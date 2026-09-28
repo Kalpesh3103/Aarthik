@@ -5,7 +5,7 @@ permalink: /privacy-policy
 
 # Aarthik Privacy Policy
 
-Last updated: **17 September 2026**
+Last updated: **28 September 2026**
 
 **Developer:** thermodevworks  
 **Contact:** thermodevworks@gmail.com  
@@ -18,9 +18,15 @@ Aarthik is a personal finance tracker. This policy explains how it handles infor
 
 The app stores accounts, bank names, optional account suffixes, balances, credit limits, transactions, amounts, dates, categories, notes, payment references, transfers, preferences, and extracted import drafts in app-private storage. SMS import records also contain sender details and message fingerprints for duplicate detection. Aarthik does not connect to your bank or request bank login credentials.
 
+Remembered merchant-category preferences and extracted merchant identities are also stored locally. When you explicitly select Remember while saving a category change, that preference is used for future matching payments. Saving only the current payment does not change the remembered preference. Deleting a transaction does not delete its remembered preference; clearing app storage removes both.
+
+Your theme choice (Light, Dark, or Device default) is saved in app-private preferences and can be changed in **More → Settings → Theme**. Device default follows Android's current light/dark setting. Language and SMS import controls are also available under **More → Settings**. Theme selection does not require an account or a new permission and is not sent to a developer-operated server.
+
 ## 3. Optional SMS access
 
-With your consent and Android SMS permission, the app receives incoming SMS in the background, even when the app is closed. It checks sender information and parses supported bank transaction messages to automatically save income and expenses. It does not scan your existing inbox. Unsupported and unreadable messages are ignored. Raw SMS bodies are not persisted or logged by the app. Extracted transaction information and duplicate-detection records are retained locally. Turn import off in **More → SMS settings** or revoke SMS permission in Android app settings.
+Current bank options are SBI, ICICI Bank, HDFC Bank, Central Bank of India (CBI), and Kotak Bank. SMS import recognizes selected transaction-message formats from these banks; not every alert is supported.
+
+With your consent and Android SMS permission, the app receives incoming SMS in the background, even when the app is closed. It checks sender information and parses supported bank transaction messages to automatically save income and expenses. It does not scan your existing inbox. Unsupported and unreadable messages are ignored. Raw SMS bodies are not persisted or logged by the app. Extracted transaction information and duplicate-detection records are retained locally. Turn import off in **More → Settings → SMS settings** or revoke SMS permission in Android app settings.
 
 ## 4. Screenshot import and Google ML Kit
 
